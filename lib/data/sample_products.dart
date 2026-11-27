@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: 1,
+    name: 'Blush',
+    price: 250.00,
+    category: 'Face Makeup',
+    imagePath: 'assets/images/blush.jfif',
+    description: 'A beautiful blush that gives your cheeks a natural glow.',
+  ),
+  Product(
+    id: 2,
+    name: 'Contour',
+    price: 350.00,
+    category: 'Face Makeup',
+    imagePath: 'assets/images/contour.jfif',
+    description: 'A contour product for defining and shaping your face.',
+  ),
+  Product(
+    id: 3,
+    name: 'Eyeliner',
+    price: 180.00,
+    category: 'Eye Makeup',
+    imagePath: 'assets/images/eyeliner.jfif',
+    description: 'An eyeliner for creating beautiful eye looks.',
+  ),
+  Product(
+    id: 4,
+    name: 'Eyeshadow',
+    price: 450.00,
+    category: 'Eye Makeup',
+    imagePath: 'assets/images/eyeshadow.jfif',
+    description: 'An eyeshadow palette for everyday and special occasions.',
+  ),
+  Product(
+    id: 5,
+    name: 'Lip Gloss',
+    price: 199.00,
+    category: 'Lip Makeup',
+    imagePath: 'assets/images/lipgloss.jfif',
+    description: 'A glossy lip product for a shiny finish.',
+  ),
+  Product(
+    id: 6,
+    name: 'Lipstick',
+    price: 299.00,
+    category: 'Lip Makeup',
+    imagePath: 'assets/images/lipstick.jfif',
+    description: 'A lipstick that adds color and style to your lips.',
+  ),
+  Product(
+    id: 7,
+    name: 'Mascara',
+    price: 220.00,
+    category: 'Eye Makeup',
+    imagePath: 'assets/images/mascara.jfif',
+    description: 'A mascara that enhances the appearance of your lashes.',
+  ),
+  Product(
+    id: 8,
+    name: 'Powder',
+    price: 280.00,
+    category: 'Face Makeup',
+    imagePath: 'assets/images/powder.jfif',
+    description: 'A face powder for a smooth-looking makeup finish.',
+  ),
+];
