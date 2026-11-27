@@ -1,17 +1,24 @@
-# catalog_app
+# Catalog App
 
-A new Flutter project.
+ALTRE, AVRIL MARIELLE
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+A Flutter product catalog application featuring product images, prices, descriptions, and categories.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
+- Responsive product list and grid layouts
+- Product detail screen
+- Light and dark mode
+- Accessible product images and buttons
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Layout Breakpoints
+- Below 600 pixels: List layout
+- 600–839 pixels: Two-column grid
+- 840 pixels and above: Three-column grid
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+See the screenshots folder for the required app screenshots.
+
+## Technologies
+- Flutter
+- Dart
